@@ -249,5 +249,7 @@ Staff: intake and front desk updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
